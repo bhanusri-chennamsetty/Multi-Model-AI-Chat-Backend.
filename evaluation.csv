@@ -1,0 +1,12 @@
+test_case,expected_result,actual_result
+CLI accepts mock provider,Starts chat without provider error,
+CLI exits with /exit,Exits cleanly without exception,
+Unknown provider,Clear unknown-provider error,
+OpenAI key missing,Clear local configuration error before network call,
+Gemini key missing,Clear local configuration error before network call,
+Valid text fixture,Normalized successful text result,
+Empty text fixture,Normalized empty-response error,
+Exception fixture,Provider exception is surfaced to caller,
+Conversation isolation,Two conversation objects retain separate messages,
+Three-chunk stream,Chunks are combined in order,
+Interrupted stream,Error is returned with partial text,
